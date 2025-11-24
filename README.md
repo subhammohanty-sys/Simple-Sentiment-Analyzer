@@ -1,8 +1,6 @@
-🧠 My Sentiment Analysis Project
+---- Sentiment Analysis Project ----
 
-👋 Introduction
-
-Hi! This is my First Year B.Tech project. I built a simple Python application that uses Natural Language Processing (NLP) to figure out the "mood" of a sentence.
+ I built a simple Python application that uses Natural Language Processing (NLP) to figure out the "mood" of a sentence.
 
 Basically, you type something in, and the AI tells you if it's Positive, Negative, or Neutral. It also saves everything to a file so you can check your history later.
 
